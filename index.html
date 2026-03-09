@@ -4,80 +4,271 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pricing Plans</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="cards-container">
+    <h1 class="pricing-title">Pricing</h1>
+    <div class="pricing-toggle">
+        <input type="radio" id="billing-monthly" name="billing" checked>
+        <label for="billing-monthly" class="pricing-toggle-option pricing-toggle-option--monthly is-active">Monthly</label>
+        <input type="radio" id="billing-yearly" name="billing">
+        <label for="billing-yearly" class="pricing-toggle-option pricing-toggle-option--yearly">Yearly</label>
+    </div>
+    <div class="pricing-content">
+    <p class="pricing-subtitle">Individual Plans</p>
+    <div class="cards-container cards-container--monthly">
         <div class="card">
-            <h1 class="card-title">Hobby</h1>
-            <p class="card-price">Free</p>
-            <div class="card-content">
-                <p class="includes-text">Includes:</p>
-                <ul class="features-list">
-                    <li>
-                        <span class="checkmark">✓</span>
-                        No credit card required
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Limited Agent requests
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Limited Tab completions
-                    </li>
-                </ul>
+            <div class="card-body">
+                <h3 class="card-title">Hobby</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">Free</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Includes:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            No credit card required
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Limited Agent requests
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Limited Tab completions
+                        </li>
+                    </ul>
+                </div>
             </div>
             <button class="download-button">Download</button>
         </div>
         <div class="card">
-            <h1 class="card-title">Pro</h1>
-            <p class="card-price">$20/mo.</p>
-            <div class="card-content">
-                <p class="includes-text">Everything in Hobby, plus:</p>
-                <ul class="features-list">
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Extended limits on Agent
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Unlimited Tab completions
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Background Agents
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Maximum context windows
-                    </li>
-                </ul>
+            <div class="card-body">
+                <h3 class="card-title">Pro</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">$20</span>
+                    <span class="card-price-frequency">/mo.</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Everything in Hobby, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Extended limits on Agent
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Unlimited Tab completions
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Background Agents
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Maximum context windows
+                        </li>
+                    </ul>
+                </div>
             </div>
             <button class="download-button">Get Pro</button>
         </div>
         <div class="card">
-            <h1 class="card-title">Ultra</h1>
-            <p class="card-price">$200</p>
-            <div class="card-content">
-                <p class="includes-text">Everything in Pro, plus:</p>
-                <ul class="features-list">
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Priority support
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Team collaboration features
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Advanced analytics dashboard
-                    </li>
-                </ul>
+            <div class="card-body">
+                <h3 class="card-title">Pro+ <span class="card-badge">Recommended</span></h3>
+                <p class="card-price">
+                    <span class="card-price-amount">$60</span>
+                    <span class="card-price-frequency">/mo.</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Everything in Pro, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Priority support
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Team collaboration features
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Advanced analytics dashboard
+                        </li>
+                    </ul>
+                </div>
             </div>
-            <button class="download-button">Go Ultra</button>
+            <button class="download-button download-button--primary">Get Pro+</button>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h3 class="card-title">Ultra</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">$200</span>
+                    <span class="card-price-frequency">/mo.</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Everything in Pro+, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Dedicated account manager
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Custom usage limits
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Enterprise-grade security features
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <button class="download-button">Get Ultra</button>
         </div>
     </div>
+    <div class="cards-container cards-container--yearly cards-container--hidden">
+        <div class="card">
+            <div class="card-body">
+                <h3 class="card-title">Hobby</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">Free</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Includes:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            No credit card required
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Limited Agent requests
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Limited Tab completions
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <button class="download-button">Download</button>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h3 class="card-title">Pro</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">$16</span>
+                    <span class="card-price-frequency">/mo.</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Everything in Hobby, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Extended limits on Agent
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Unlimited Tab completions
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Background Agents
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Maximum context windows
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <button class="download-button">Get Pro</button>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h3 class="card-title">Pro+ <span class="card-badge">Recommended</span></h3>
+                <p class="card-price">
+                    <span class="card-price-amount">$48</span>
+                    <span class="card-price-frequency">/mo.</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Everything in Pro, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Priority support
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Team collaboration features
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Advanced analytics dashboard
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <button class="download-button download-button--primary">Get Pro+</button>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h3 class="card-title">Ultra</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">$160</span>
+                    <span class="card-price-frequency">/mo.</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Everything in Pro+, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Dedicated account manager
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Custom usage limits
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Enterprise-grade security features
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <button class="download-button">Get Ultra</button>
+        </div>
+    </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const monthlyRadio = document.getElementById('billing-monthly');
+            const yearlyRadio = document.getElementById('billing-yearly');
+            const monthlyContainer = document.querySelector('.cards-container--monthly');
+            const yearlyContainer = document.querySelector('.cards-container--yearly');
+            const monthlyLabel = document.querySelector('.pricing-toggle-option--monthly');
+            const yearlyLabel = document.querySelector('.pricing-toggle-option--yearly');
+
+            function updateBillingView() {
+                const showMonthly = monthlyRadio.checked;
+                monthlyContainer.classList.toggle('cards-container--hidden', !showMonthly);
+                yearlyContainer.classList.toggle('cards-container--hidden', showMonthly);
+
+                monthlyLabel.classList.toggle('is-active', showMonthly);
+                yearlyLabel.classList.toggle('is-active', !showMonthly);
+            }
+
+            monthlyRadio.addEventListener('change', updateBillingView);
+            yearlyRadio.addEventListener('change', updateBillingView);
+
+            updateBillingView();
+        });
+    </script>
 </body>
 </html>
